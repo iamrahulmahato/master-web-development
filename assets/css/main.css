@@ -227,6 +227,7 @@ ul[class], ol[class] { list-style: none; padding: 0; }
   font: 400 25px/1 var(--display);
   letter-spacing: 0.02em;
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .nav__links {
@@ -381,7 +382,8 @@ ul[class], ol[class] { list-style: none; padding: 0; }
 
 .hero__title {
   margin: 0;
-  font: 400 clamp(3.4rem, 8.6vw, 8.4rem)/0.9 var(--display);
+  /* Capped by height too, so headline + text + buttons fit the first screen. */
+  font: 400 clamp(3.4rem, min(8.6vw, 15vh), 8.4rem)/0.9 var(--display);
   letter-spacing: -0.005em;
   user-select: none;
 }
@@ -1292,6 +1294,33 @@ ul[class], ol[class] { list-style: none; padding: 0; }
   .stats__grid li:nth-child(3) { border-right: 0; }
   .stats__grid li:nth-child(4) { padding-left: 0; }
   .stats__grid li:nth-child(n + 4) { border-top: 1px solid var(--line); }
+}
+
+/* Narrow desktops: the nav has to fit on one line. */
+@media (min-width: 981px) and (max-width: 1180px) {
+  .nav__inner { gap: 18px; }
+  .nav__links a { padding-inline: 10px; }
+  .nav__actions .btn--ghost { display: none; }
+}
+
+/* Short desktop windows (laptops at 125% scaling, small browser windows):
+   tighten the hero so the buttons stay above the fold. */
+@media (min-width: 981px) and (max-height: 860px) {
+  .hero__panel { padding-top: clamp(24px, 4.5vh, 48px); padding-bottom: clamp(32px, 6vh, 56px); }
+  .hero__lede { margin-top: 2.6vh; font-size: clamp(15px, 2.5vh, 19px); }
+  .hero__cta { margin-top: 3.2vh; }
+  .hero__cta .btn--big { min-height: clamp(48px, 7.4vh, 60px); padding-block: 12px; }
+  .hero__hint { display: none; }
+  .stickers .sticker { scale: 0.86; }
+}
+@media (min-width: 981px) and (max-height: 620px) {
+  .topbar { display: none; }
+  .nav__inner { min-height: 62px; }
+  .hero { padding-top: 10px; }
+  .hero__panel { min-height: calc(100svh - 72px); }
+  .hero__title { font-size: clamp(3.4rem, min(8.6vw, 13vh), 8.4rem); }
+  .stickers .sticker { scale: 0.72; }
+  .toolbar { top: 72px; }
 }
 
 @media (max-width: 980px) {
