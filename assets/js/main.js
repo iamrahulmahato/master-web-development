@@ -183,14 +183,6 @@
     s.el.addEventListener("pointercancel", drop);
   }
 
-  /* --------------------------------------------------------------- tapes */
-  for (const track of $$("[data-tape]")) {
-    const run = track.dataset.tape.split("|")
-      .map((w) => `<span class="tape__item">${esc(w)}<svg><use href="#i-star"/></svg></span>`).join("");
-    // Two identical halves so translateX(-50%) loops without a seam.
-    track.innerHTML = run.repeat(3) + run.repeat(3);
-  }
-
   /* ----------------------------------------------------- reveal + counters */
   const fmt = (n) => Math.round(n).toLocaleString("en-US");
   const animateNumber = (el, to) => {
