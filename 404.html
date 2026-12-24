@@ -1,74 +1,63 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>404 PAGE</title>
-    <link rel="shortcut icon" href="./assets/images/favicon2.webp" type="image/png" />
-<link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/3.3.7/css/bootstrap.min.css'>
-<link rel='stylesheet' href='https://fonts.googleapis.com/css?family=Arvo'>
-<style>
-    
-.page_404{ padding:40px 0; background:#fff; font-family: 'Arvo', serif;
-}
-
-.page_404  img{ width:100%;}
-
-.four_zero_four_bg{
- 
- background-image: url(https://cdn.dribbble.com/users/285475/screenshots/2083086/dribbble_1.gif);
-    height: 400px;
-    background-position: center;
- }
- 
- 
- .four_zero_four_bg h1{
- font-size:80px;
- }
- 
-  .four_zero_four_bg h3{
-			 font-size:80px;
-			 }
-			 
-			 .link_404{			 
-	color: #fff!important;
-    padding: 10px 20px;
-    background: #39ac31;
-    margin: 20px 0;
-    display: inline-block;}
-	.contant_box_404{ margin-top:-50px;}
-</style>
-    
-  </head>
-  
-  <body>
-  
-    <section class="page_404">
-      <div class="container">
-          <div class="row">	
-          <div class="col-sm-12 ">
-          <div class="col-sm-10 col-sm-offset-1  text-center">
-          <div class="four_zero_four_bg">
-              <h1 class="text-center ">404</h1>
-          
-          
-          </div>
-          
-          <div class="contant_box_404">
-          <h3 class="h2">
-          Look like you're lost
-          </h3>
-          
-          <p>The page you are looking for not available!</p>
-          
-          <a href="/" class="link_404">Go to Home</a>
-      </div>
-          </div>
-          </div>
-          </div>
-      </div>
-  </section>
-  
-  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Page not found · Master Web Development</title>
+  <link rel="icon" href="/assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600&display=swap">
+  <!-- Self-contained on purpose: hosts serve this page at any missing URL, where relative links break. -->
+  <style>
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100svh;
+      display: grid;
+      place-items: center;
+      padding: 40px 20px;
+      background: #f0f0f0;
+      color: #121212;
+      font: 400 16px/1.6 "Poppins", system-ui, sans-serif;
+      text-align: center;
+    }
+    main { display: grid; justify-items: center; gap: 22px; max-width: 34rem; }
+    svg { width: 150px; height: 150px; overflow: visible; }
+    rect { fill: #121212; }
+    .star { fill: #ff7328; transform-box: fill-box; transform-origin: center; animation: spin 16s linear infinite; }
+    .fallen { fill: #ff7328; transform-box: fill-box; transform-origin: center; animation: fall 2.4s cubic-bezier(.2,.8,.2,1) .5s both; }
+    @keyframes fall { 30% { transform: rotate(16deg); } 62%, 100% { transform: translate(14px, 158px) rotate(98deg); } }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    h1 { margin: 12px 0 0; font: 400 clamp(110px, 24vw, 220px)/0.8 "Anton", Impact, sans-serif; letter-spacing: -0.01em; }
+    p { margin: 0; color: #5a5a5a; }
+    a {
+      display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 12px 26px;
+      border-radius: 16px; background: #121212; color: #fff; font-weight: 600; text-decoration: none;
+      transition: transform .25s cubic-bezier(.34,1.56,.64,1);
+    }
+    a:hover { transform: translateY(-2px); }
+    a:focus-visible { outline: 3px solid #ff7328; outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { .star, .fallen { animation: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <svg viewBox="0 0 120 120" aria-hidden="true">
+      <rect x="0" y="0" width="20" height="20" rx="4.5"/><rect x="0" y="25" width="20" height="20" rx="4.5"/><rect x="0" y="50" width="20" height="20" rx="4.5"/><rect x="0" y="75" width="20" height="20" rx="4.5"/><rect x="0" y="100" width="20" height="20" rx="4.5"/>
+      <rect x="25" y="25" width="20" height="20" rx="4.5"/><rect class="fallen" x="75" y="25" width="20" height="20" rx="4.5"/>
+      <rect x="100" y="0" width="20" height="20" rx="4.5"/><rect x="100" y="25" width="20" height="20" rx="4.5"/><rect x="100" y="50" width="20" height="20" rx="4.5"/><rect x="100" y="75" width="20" height="20" rx="4.5"/><rect x="100" y="100" width="20" height="20" rx="4.5"/>
+      <path class="star" d="M60 43.5L63.58 52.57L72.9 49.71L68.04 58.16L76.09 63.67L66.45 65.14L67.16 74.87L60 68.25L52.84 74.87L53.55 65.14L43.91 63.67L51.96 58.16L47.1 49.71L56.42 52.57Z"/>
+    </svg>
+    <h1>404</h1>
+    <p>A block fell out of the grid. This page doesn't exist, or the project was renamed when the repository was reorganized.</p>
+    <a href="/" id="home">Back to all projects</a>
+  </main>
+  <script>
+    // Works on a root domain and under a sub-path such as /master-web-development/.
+    var base = location.pathname.match(/^\/master-web-development\//);
+    if (base) document.getElementById("home").href = base[0];
+  </script>
 </body>
 </html>

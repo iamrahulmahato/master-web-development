@@ -1,0 +1,29 @@
+# Dependencies: install them with npm or pip instead of committing them
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Archives and binaries
+*.zip
+*.rar
+*.7z
+*.exe
+*.swf
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local design references
+inspiration/
+
+# Vercel CLI
+.vercel/

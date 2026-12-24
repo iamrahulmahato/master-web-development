@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · Master Web Development</title>
+  <meta name="description" content="What the Master Web Development website does with your data: no accounts, no cookies, no analytics.">
+  <link rel="icon" href="../assets/brand/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="../assets/css/main.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap nav__inner">
+      <a class="brand" href="../index.html" aria-label="Master Web Development, home">
+        <img class="brand__mark" src="../assets/brand/mark.svg" alt="" width="38" height="38">
+        <span class="brand__word">Master Web Dev</span>
+      </a>
+      <a class="btn btn--dark" href="../index.html#projects">All projects</a>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div class="wrap">
+      <div class="page__head">
+        <p class="eyebrow">Last updated December 2026</p>
+        <h1>Privacy</h1>
+        <p>Short version: this website has no accounts, no forms, no cookies, no analytics and no ads.</p>
+      </div>
+
+      <article class="prose">
+        <h2>What this website is</h2>
+        <p>Master Web Development is a static website that lists open-source projects from the <a href="https://github.com/iamrahulmahato/master-web-development">GitHub repository</a> of the same name. It doesn't ask you to sign up and doesn't collect personal information.</p>
+
+        <h2>Requests to other services</h2>
+        <p>To show the page, your browser talks to a few services. Each one sees your IP address, as any website you visit does.</p>
+        <ul>
+          <li><strong>The hosting provider</strong> (for example Vercel or GitHub Pages) serves the files and keeps standard request logs.</li>
+          <li><strong>Google Fonts</strong> serves the Anton and Poppins typefaces.</li>
+          <li><strong>GitHub</strong> provides the star, fork and contributor numbers and the contributor avatars.</li>
+        </ul>
+
+        <h2>What is stored in your browser</h2>
+        <ul>
+          <li><code>mwd-github-v1</code> in localStorage: a copy of the public GitHub numbers, so the page doesn't ask GitHub again for six hours.</li>
+          <li><code>mwd-intro</code> in sessionStorage: remembers that you've seen the opening animation. It is cleared when you close the tab.</li>
+        </ul>
+        <p>Neither contains anything about you. You can clear both from your browser settings at any time.</p>
+
+        <h2>The projects</h2>
+        <p>Each project is a separate mini app written by a contributor. Some save data in your browser (for example a to-do list), some call public APIs such as weather or dictionary services, and a few can use your camera or microphone after your browser asks for permission. Nothing is sent to the maintainers. You can read every project's code through the Code link on its card.</p>
+
+        <h2>Questions</h2>
+        <p>Open an issue on <a href="https://github.com/iamrahulmahato/master-web-development/issues">GitHub</a>. To report a security problem privately, follow the <a href="https://github.com/iamrahulmahato/master-web-development/blob/main/SECURITY.md">security policy</a>.</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__bottom">
+      <p>© 2022–2026 Rahul Mahato and contributors. MIT licensed.</p>
+      <p><a href="terms.html">Terms</a> · <a href="../index.html">Home</a></p>
+    </div>
+  </footer>
+</body>
+</html>
