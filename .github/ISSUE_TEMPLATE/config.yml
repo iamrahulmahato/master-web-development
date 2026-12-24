@@ -1,5 +1,5 @@
 blank_issues_enabled: true
 contact_links:
-  - name: Questions or need suggestions?
-    url: https://github.com/iamrahulmahato/master-web-development/discussions/new?category=q-a
-    about: You can create a Q&A discussion and ask for clarifications 
+  - name: How to contribute
+    url: https://github.com/iamrahulmahato/master-web-development/blob/main/CONTRIBUTING.md
+    about: Read the contributing guide before opening an issue or pull request.

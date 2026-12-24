@@ -1,5 +1,5 @@
-@import url('/assets/style/reset.css');
-@import url('/assets/style/animations.css');
+@import url('reset.css');
+@import url('animations.css');
 
 body {
   height: 100vh;
@@ -51,7 +51,7 @@ body {
   flex-direction: column;
   align-items: center;
   height: 90vh;
-  background: url('/assets/images/bgimg.jpg') center center/cover no-repeat;
+  background: url('../images/bgimg.jpg') center center/cover no-repeat;
 }
 .logo {
   width: 40vw;
